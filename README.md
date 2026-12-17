@@ -1,4 +1,7 @@
 # Retail Sales Analytics Dashboard
+## Dashboard Preview
+
+![Retail Sales Dashboard](images/dashboard.png)
 
 ## Project Overview
 The Retail Sales Analytics Dashboard is an interactive data analytics project developed using Python and Streamlit. It analyzes retail sales data to understand business performance, identify profit trends, and evaluate product, customer, and regional performance.
