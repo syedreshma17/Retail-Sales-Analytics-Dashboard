@@ -1,7 +1,7 @@
 # Retail Sales Analytics Dashboard
 
 ## Project Overview
-This project analyzes retail sales data to understand sales performance, profit trends, customer behavior, and product performance.
+The Retail Sales Analytics Dashboard is an interactive data analytics project developed using Python and Streamlit. It analyzes retail sales data to understand business performance, identify profit trends, and evaluate product, customer, and regional performance.
 
 ## Technologies Used
 - Python
@@ -11,27 +11,63 @@ This project analyzes retail sales data to understand sales performance, profit 
 - Matplotlib
 - Excel
 
-## Key Features
-- Total Sales and Profit KPIs
-- Total Orders and Customers
-- Monthly Sales Analysis
-- Monthly Profit Analysis
-- Category-wise Analysis
-- Region-wise Analysis
-- Top 5 Products
-- Top 5 Customers
-- Loss-Making Products
-- Interactive Region and Category Filters
-
 ## Dataset
-Superstore Retail Dataset containing 9,994 records and 21 columns.
+- Dataset: Superstore Retail Dataset
+- Total Records: 9,994
+- Total Columns: 21
 
-## How to Run
-1. Install required libraries:
-   pip install -r requirements.txt
+## Key Features
+- Business performance KPIs
+- Monthly sales and profit analysis
+- Category-wise sales and profit analysis
+- Region-wise business performance
+- Top 5 products by sales
+- Top 5 customers by sales
+- Loss-making product identification
+- Interactive region and category filters
 
-2. Run the dashboard:
-   streamlit run app.py
+## Key Business Insights
+- Technology generated the highest sales and profit among the three product categories.
+- The West region recorded the highest sales and profit.
+- November recorded the highest monthly sales.
+- December recorded the highest monthly profit.
+- Furniture generated comparatively lower profit despite substantial sales.
+- 301 products had negative overall profit.
+
+## Project Structure
+```text
+Retail_Sales_Dashboard/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
+├── data/
+│   └── Superstore.xlsx
+│
+└── src/
+    ├── data_cleaning.py
+    ├── analysis.py
+    └── visualizations.py
+```
+
+## How to Run the Project
+
+1. Clone the repository:
+   `git clone https://github.com/syedreshma17/Retail-Sales-Analytics-Dashboard.git`
+
+2. Navigate to the project folder:
+   `cd Retail-Sales-Analytics-Dashboard`
+
+3. Install dependencies:
+   `pip install -r requirements.txt`
+
+4. Launch the dashboard:
+   `python -m streamlit run app.py`
 
 ## Project Goal
-To analyze retail business data and identify useful insights that support better business decisions.
+To transform retail sales data into meaningful business insights through data analysis and interactive visualizations.
+
+## Author
+Reshma Syed
